@@ -14,8 +14,21 @@ Insert OnInit function
 
 Translates into
 
+    string IndicatorName;
+    string IndicatorObjPrefix;
+
+    string GenerateIndicatorName(const string target)
+    {
+       string name = target;
+       return name;
+    }
+
     int OnInit(void)
     {
+       IndicatorName = GenerateIndicatorName("Name");
+       IndicatorObjPrefix = "__" + IndicatorName + "__";
+       IndicatorSetString(INDICATOR_SHORTNAME, IndicatorName);
+       IndicatorSetInteger(INDICATOR_DIGITS, Digits());
        return INIT_SUCCEEDED;//INIT_FAILED
     }
 
@@ -37,7 +50,11 @@ Translates into
                     const int& spread[]          // Spread array
     )
     {
-       //TODO
+       for (int pos = prev_calculated; pos < rates_total; ++pos)
+       {
+      
+       }
+       return rates_total;
     }
 
 ## OnDeinit
@@ -48,5 +65,5 @@ Translates into
 
     void OnDeinit(const int reason)
     {
-       //TODO
+       ObjectsDeleteAll(0, IndicatorObjPrefix);
     }
