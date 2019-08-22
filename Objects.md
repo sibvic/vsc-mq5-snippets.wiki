@@ -1,0 +1,24 @@
+# createTextObject
+
+Creates OBJ_TEXT
+
+Translates into
+
+    int id = IndicatorObjPrefix + "textId";
+    if (ObjectFind(chart_ID, id) == -1)
+    {
+        if (ObjectCreate(chart_ID, name, OBJ_TEXT, sub_window, time, price))
+        {
+            ObjectSetString(chart_ID,name,OBJPROP_FONT,font); 
+            ObjectSetInteger(chart_ID,name,OBJPROP_FONTSIZE,font_size); 
+            ObjectSetDouble(chart_ID,name,OBJPROP_ANGLE,angle); 
+            ObjectSetInteger(chart_ID,name,OBJPROP_ANCHOR,anchor); 
+            ObjectSetInteger(chart_ID,name,OBJPROP_COLOR,clr); 
+            ObjectSetInteger(chart_ID,name,OBJPROP_BACK,back); 
+            ObjectSetInteger(chart_ID,name,OBJPROP_SELECTABLE,selection); 
+            ObjectSetInteger(chart_ID,name,OBJPROP_SELECTED,selection); 
+            ObjectSetInteger(chart_ID,name,OBJPROP_HIDDEN,hidden); 
+            ObjectSetInteger(chart_ID,name,OBJPROP_ZORDER,z_order); 
+        }
+    }
+    ObjectSetString(chart_ID,name,OBJPROP_TEXT,text); 
