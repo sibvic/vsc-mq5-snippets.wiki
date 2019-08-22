@@ -39,3 +39,14 @@ Translates into
     {
        //TODO
     }
+
+## OnDeinit
+
+Insert OnDeinit function
+
+Translates into
+
+    void OnDeinit(const int reason)
+    {
+       //TODO
+    }
