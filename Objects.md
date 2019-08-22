@@ -4,7 +4,7 @@ Creates OBJ_TEXT
 
 Translates into
 
-    int id = IndicatorObjPrefix + "textId";
+    string id = IndicatorObjPrefix + "textId";
     if (ObjectFind(chart_ID, id) == -1)
     {
         if (ObjectCreate(chart_ID, name, OBJ_TEXT, sub_window, time, price))
