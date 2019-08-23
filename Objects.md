@@ -12,7 +12,7 @@ Translates into
             ObjectSetString(chart_ID,name,OBJPROP_FONT,font); 
             ObjectSetInteger(chart_ID,name,OBJPROP_FONTSIZE,font_size); 
             ObjectSetDouble(chart_ID,name,OBJPROP_ANGLE,angle); 
-            ObjectSetInteger(chart_ID,name,OBJPROP_ANCHOR,anchor); 
+            ObjectSetInteger(chart_ID,name,OBJPROP_ANCHOR,|ANCHOR_LEFT_UPPER,ANCHOR_LEFT,ANCHOR_LEFT_LOWER,ANCHOR_LOWER,ANCHOR_RIGHT_LOWER,ANCHOR_RIGHT,ANCHOR_RIGHT_UPPER,ANCHOR_UPPER,ANCHOR_CENTER|); 
             ObjectSetInteger(chart_ID,name,OBJPROP_COLOR,clr); 
             ObjectSetInteger(chart_ID,name,OBJPROP_BACK,back); 
             ObjectSetInteger(chart_ID,name,OBJPROP_SELECTABLE,selection); 
