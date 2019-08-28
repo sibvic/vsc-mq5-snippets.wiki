@@ -6,6 +6,14 @@ Translates into
 
     handle = iCustom(_Symbol, _Period, "::Indicators\\indicatorName", params);
 
+# IndicatorReleaseClipboard, IndicatorRelease
+
+Releases the indicator handle.
+
+Translates into
+
+    IndicatorRelease(indicator_handle);
+
 # CopyBuffer
 
 Copy buffer data
