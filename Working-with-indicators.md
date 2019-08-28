@@ -32,3 +32,11 @@ Create stochastic indicator.
 Translates into
 
     handle = iStochastic(_Symbol, _Period, stoch_k, stoch_d, stoch_slowing, |MODE_SMA,MODE_EMA,MODE_SMMA,MODE_LWMA|, |STO_LOWHIGH,STO_CLOSECLOSE|);
+
+# StochasticOutput
+
+Lookup for the stochastic output stream.
+
+Translates into
+
+    |MAIN_LINE,SIGNAL_LINE|
