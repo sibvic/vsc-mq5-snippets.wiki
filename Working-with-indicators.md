@@ -16,3 +16,11 @@ Translates into
     if (CopyBuffer(indicator_handle, buffer_num, start_pos_or_time, count, buffer) == count)
     {
     }
+
+# Stochastic
+
+Create stochastic indicator.
+
+Translates into
+
+    handle = iStochastic(_Symbol, _Period, stoch_k, stoch_d, stoch_slowing, |MODE_SMA,MODE_EMA,MODE_SMMA,MODE_LWMA|, |STO_LOWHIGH,STO_CLOSECLOSE|);
