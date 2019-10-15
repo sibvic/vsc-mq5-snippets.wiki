@@ -49,6 +49,14 @@ Translates into
 
     handle = iADX(_Symbol, _Period, adx_period);
 
+## averagesMT5
+
+Creates averages indicator.
+
+Translates into
+
+    handle = iMA(_Symbol, _Period, ma_period, ma_shift, |MODE_SMA,MODE_EMA,MODE_SMMA,MODE_LWMA|, |PRICE_CLOSE,PRICE_OPEN,PRICE_HIGH,PRICE_LOW,PRICE_MEDIAN,PRICE_TYPICAL,PRICE_WEIGHTED|);
+
 ## StochasticOutput
 
 Lookup for the stochastic output stream.
