@@ -25,7 +25,7 @@ Translates into
     {
     }
 
-## StochasticMT5
+## stochasticMT5
 
 Create stochastic indicator.
 
@@ -40,6 +40,14 @@ Create ATR indicator.
 Translates into
 
     handle = iATR(_Symbol, _Period, length);
+
+## adxMT5
+
+Create ADX indicator.
+
+Translates into
+
+    handle = iADX(_Symbol, _Period, adx_period);
 
 ## StochasticOutput
 
