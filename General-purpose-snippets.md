@@ -78,3 +78,14 @@ PlotIndexSetInteger function.
 Translates into
 
     PlotIndexSetInteger(id, |PLOT_ARROW,PLOT_ARROW_SHIFT,PLOT_DRAW_BEGIN,PLOT_DRAW_TYPE,PLOT_SHOW_DATA,PLOT_SHIFT,PLOT_LINE_STYLE,PLOT_LINE_WIDTH,PLOT_COLOR_INDEXES,PLOT_LINE_COLOR|, value);
+
+## pipSizeMT5
+
+Get pip size
+
+Translates into
+
+    double point = SymbolInfoDouble(_Symbol, SYMBOL_POINT);
+    int digit = (int)SymbolInfoInteger(_Symbol, SYMBOL_DIGITS);
+    int mult = digit == 3 || digit == 5 ? 10 : 1;
+    double pipSize = point * mult;
