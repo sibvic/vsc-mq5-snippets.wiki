@@ -22,3 +22,5 @@ Translates into
         }
     }
     ObjectSetString(chart_ID,name,OBJPROP_TEXT,text); 
+
+## ObjectSetTextMT5
