@@ -24,3 +24,15 @@ Translates into
     ObjectSetString(chart_ID,name,OBJPROP_TEXT,text); 
 
 ## ObjectSetTextMT5
+
+ObjectSetText for backward compatibility with MT4.
+
+Translates into
+
+    void ObjectSetText(string id, string text, int fontSize, string font, color clr)
+    {
+       ObjectSetString(0, id, OBJPROP_TEXT, text);
+       ObjectSetString(0, id, OBJPROP_FONT, font);
+       ObjectSetInteger(0, id, OBJPROP_FONTSIZE, fontSize);
+       ObjectSetInteger(0, id, OBJPROP_COLOR, clr);
+    }
