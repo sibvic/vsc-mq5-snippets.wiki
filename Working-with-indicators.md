@@ -64,3 +64,22 @@ Lookup for the stochastic output stream.
 Translates into
 
     |MAIN_LINE,SIGNAL_LINE|
+
+## createInternalStreamMT5
+
+Create internal stream
+
+Translates into
+
+    SetIndexBuffer(id, stream, INDICATOR_CALCULATIONS);
+
+## createStreamMT5
+
+Create a stream
+
+Translates into
+
+    SetIndexBuffer(id, stream, INDICATOR_DATA);
+    PlotIndexSetInteger(id, PLOT_DRAW_TYPE, |DRAW_NONE,DRAW_LINE,DRAW_SECTION,DRAW_HISTOGRAM,DRAW_HISTOGRAM2,DRAW_ARROW,DRAW_ZIGZAG,DRAW_FILLING,DRAW_BARS,DRAW_CANDLES,DRAW_COLOR_LINE,DRAW_COLOR_SECTION,DRAW_COLOR_HISTOGRAM,DRAW_COLOR_HISTOGRAM2,DRAW_COLOR_ARROW,DRAW_COLOR_ZIGZAG,DRAW_COLOR_BARS,DRAW_COLOR_CANDLES|);
+    PlotIndexSetInteger(id, PLOT_LINE_COLOR, clr);
+    PlotIndexSetString(id, PLOT_LABEL, name);
