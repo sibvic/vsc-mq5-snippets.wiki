@@ -94,8 +94,16 @@ Translates into
 
 ## macdMT5
 
-Create MACD indicator.
+Creates MACD indicator.
 
 Translates into
 
-    handle = iRSI(_Symbol, _Period, fast_ema_period, slow_ema_period, signal_period, |PRICE_CLOSE,PRICE_OPEN,PRICE_HIGH,PRICE_LOW,PRICE_MEDIAN,PRICE_TYPICAL,PRICE_WEIGHTED|);
+    handle = iMACD(_Symbol, _Period, fast_ema_period, slow_ema_period, signal_period, |PRICE_CLOSE,PRICE_OPEN,PRICE_HIGH,PRICE_LOW,PRICE_MEDIAN,PRICE_TYPICAL,PRICE_WEIGHTED|);
+
+## momentumMT5
+
+Creates Momentum indicator.
+
+Translates into
+
+    handle = iMomentum(_Symbol, _Period, mom_period, |PRICE_CLOSE,PRICE_OPEN,PRICE_HIGH,PRICE_LOW,PRICE_MEDIAN,PRICE_TYPICAL,PRICE_WEIGHTED|);
