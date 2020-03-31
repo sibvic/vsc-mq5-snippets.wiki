@@ -107,3 +107,12 @@ Creates Momentum indicator.
 Translates into
 
     handle = iMomentum(_Symbol, _Period, mom_period, |PRICE_CLOSE,PRICE_OPEN,PRICE_HIGH,PRICE_LOW,PRICE_MEDIAN,PRICE_TYPICAL,PRICE_WEIGHTED|);
+
+## cciMT5
+
+Creates CCI indicator.
+
+Translates into
+
+    handle = iCCI(_Symbol, _Period, mom_period, |PRICE_CLOSE,PRICE_OPEN,PRICE_HIGH,PRICE_LOW,PRICE_MEDIAN,PRICE_TYPICAL,PRICE_WEIGHTED|);
+
