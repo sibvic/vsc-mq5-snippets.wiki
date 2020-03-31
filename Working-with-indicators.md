@@ -91,3 +91,11 @@ Creates RSI indicator.
 Translates into
 
     handle = iRSI(_Symbol, _Period, rsi_period, |PRICE_CLOSE,PRICE_OPEN,PRICE_HIGH,PRICE_LOW,PRICE_MEDIAN,PRICE_TYPICAL,PRICE_WEIGHTED|);
+
+## macdMT5
+
+Create MACD indicator.
+
+Translates into
+
+    handle = iRSI(_Symbol, _Period, fast_ema_period, slow_ema_period, signal_period, |PRICE_CLOSE,PRICE_OPEN,PRICE_HIGH,PRICE_LOW,PRICE_MEDIAN,PRICE_TYPICAL,PRICE_WEIGHTED|);
