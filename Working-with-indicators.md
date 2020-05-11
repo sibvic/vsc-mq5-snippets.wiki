@@ -116,3 +116,25 @@ Translates into
 
     handle = iCCI(_Symbol, _Period, mom_period, |PRICE_CLOSE,PRICE_OPEN,PRICE_HIGH,PRICE_LOW,PRICE_MEDIAN,PRICE_TYPICAL,PRICE_WEIGHTED|);
 
+## maOnArrayMT5
+
+Moving average on array.
+
+Translates into
+
+    int weightsum;
+    switch (average_type)
+    {
+       case MODE_SMA:
+          SimpleMAOnBuffer(rates_total, prev_calculated, $begin, pos, in, out);
+          break;
+       case MODE_EMA:
+          ExponentialMAOnBuffer(rates_total, prev_calculated, begin, pos, in, out);
+          break;
+       case MODE_SMMA:
+          SmoothedMAOnBuffer(rates_total, prev_calculated, begin, pos, in, out);
+          break;
+       case MODE_LWMA:
+          LinearWeightedMAOnBuffer(rates_total, prev_calculated, begin, pos, in, out, weightsum);
+          break;
+    }
