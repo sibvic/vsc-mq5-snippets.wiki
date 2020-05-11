@@ -89,3 +89,25 @@ Translates into
     int digit = (int)SymbolInfoInteger(_Symbol, SYMBOL_DIGITS);
     int mult = digit == 3 || digit == 5 ? 10 : 1;
     double pipSize = point * mult;
+
+## switchPriceMT5
+
+Translates into
+
+    switch (priceType)
+    {
+        case PRICE_CLOSE:
+            break;
+        case PRICE_OPEN:
+            break;
+        case PRICE_HIGH:
+            break;
+        case PRICE_LOW:
+            break;
+        case PRICE_MEDIAN:
+            break;
+        case PRICE_TYPICAL:
+            break;
+        case PRICE_WEIGHTED:
+            break;
+    }
