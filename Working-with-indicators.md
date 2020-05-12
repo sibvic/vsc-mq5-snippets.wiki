@@ -138,3 +138,11 @@ Translates into
           LinearWeightedMAOnBuffer(rates_total, prev_calculated, begin, pos, in, out, weightsum);
           break;
     }
+
+## sarMT5
+
+Create PSAR indicator
+
+Translates into
+
+    ${1:handle} = iSAR(${2:_Symbol}, ${3:_Period}, ${4:step}, ${5:maximum});
