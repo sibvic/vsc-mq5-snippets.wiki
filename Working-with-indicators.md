@@ -145,4 +145,12 @@ Create PSAR indicator
 
 Translates into
 
-    ${1:handle} = iSAR(${2:_Symbol}, ${3:_Period}, ${4:step}, ${5:maximum});
+    handle = iSAR(_Symbol, _Period, step, maximum);
+
+## wprMT5
+
+Create WPR indicator
+
+Translate into
+
+    handle = iWPR(_Symbol, _Period, calc_period);
