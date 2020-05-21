@@ -9,3 +9,21 @@ Translates into
     #property indicator_width1 1
     #property indicator_style1 |STYLE_SOLID,STYLE_DASH,STYLE_DOT,STYLE_DASHDOT,STYLE_DASHDOTDOT|
     #property indicator_label1 "Name"
+
+## highestArrayMT5
+
+Finds the highest value in the array.
+
+Translates into
+
+    int highestIndex = ArrayMaximum(array, start, count);
+    double highest = array[highestIndex];
+
+## lowestArrayMT5
+
+Finds the lowest value in the array.
+
+Translates into
+
+    int lowestIndex = ArrayMinimum(array, start, count);
+    double lowest = array[lowestIndex];
