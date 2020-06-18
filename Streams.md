@@ -27,3 +27,13 @@ Translates into
 
     int lowestIndex = ArrayMinimum(array, start, count);
     double lowest = array[lowestIndex];
+
+## createArrowStreamMT5
+
+Create an arrows stream.
+
+Translates into
+
+    SetIndexBuffer(id, buffer, INDICATOR_DATA);
+    PlotIndexSetInteger(id, PLOT_ARROW, code);
+    PlotIndexSetInteger(id, PLOT_ARROW_SHIFT, 5);
