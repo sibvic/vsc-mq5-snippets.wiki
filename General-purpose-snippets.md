@@ -6,20 +6,38 @@ Insert OnInit function
 
 Translates into
 
-    string IndicatorName;
     string IndicatorObjPrefix;
 
-    string GenerateIndicatorName(const string target)
+    bool NamesCollision(const string name)
     {
-       string name = target;
-       return name;
+       for (int k = ObjectsTotal(0); k >= 0; k--)
+       {
+          if (StringFind(ObjectName(0, k), name) == 0)
+          {
+             return true;
+          }
+       }
+       return false;
     }
 
+    string GenerateIndicatorPrefix(const string target)
+    {
+       for (int i = 0; i < 1000; ++i)
+       {
+          string prefix = target + "_" + IntegerToString(i);
+          if (!NamesCollision(prefix))
+          {
+             return prefix;
+          }
+       }
+       return target;
+    }
+
+    int zz;
     int OnInit(void)
     {
-       IndicatorName = GenerateIndicatorName("Name");
-       IndicatorObjPrefix = "__" + IndicatorName + "__";
-       IndicatorSetString(INDICATOR_SHORTNAME, IndicatorName);
+       IndicatorObjPrefix = GenerateIndicatorPrefix("123Patterns");
+       IndicatorSetString(INDICATOR_SHORTNAME, "123Patterns");
        IndicatorSetInteger(INDICATOR_DIGITS, Digits());
        return INIT_SUCCEEDED;//INIT_FAILED
     }
