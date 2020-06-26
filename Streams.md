@@ -37,3 +37,11 @@ Translates into
     SetIndexBuffer(id, buffer, INDICATOR_DATA);
     PlotIndexSetInteger(id, PLOT_ARROW, code);
     PlotIndexSetInteger(id, PLOT_ARROW_SHIFT, 5);
+
+## createColorStreamMT5
+
+Create a color stream.
+
+Translates into
+
+    SetIndexBuffer(id, stream, INDICATOR_COLOR_INDEX);
