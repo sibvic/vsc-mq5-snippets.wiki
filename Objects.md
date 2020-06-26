@@ -91,3 +91,30 @@ Translates into
        ObjectSetInteger(0, id, OBJPROP_FONTSIZE, fontSize);
        ObjectSetInteger(0, id, OBJPROP_COLOR, clr);
     }
+
+## createRectangleLabelMT5
+
+Create rectangle label object.
+
+Translates into
+
+    string id = IndicatorObjPrefix + "textId";
+   if (ObjectFind(chart_ID, id) == -1)
+   {
+      if (ObjectCreate(chart_ID, id, OBJ_RECTANGLE, sub_window, time1, price1, time2, price2))
+      {
+         ObjectSetInteger(chart_ID, id, OBJPROP_COLOR, clr);
+         ObjectSetInteger(chart_ID, id, OBJPROP_STYLE, style);
+         ObjectSetInteger(chart_ID, id, OBJPROP_WIDTH, width);
+         ObjectSetInteger(chart_ID, id, OBJPROP_FILL, fill);
+         ObjectSetInteger(chart_ID, id, OBJPROP_BACK, back);
+         ObjectSetInteger(chart_ID, id, OBJPROP_SELECTABLE, selection);
+         ObjectSetInteger(chart_ID, id, OBJPROP_SELECTED, selection);
+         ObjectSetInteger(chart_ID, id, OBJPROP_HIDDEN, hidden);
+         ObjectSetInteger(chart_ID, id, OBJPROP_ZORDER, z_order);
+      }
+   }
+   ObjectSetInteger(chart_ID, id, OBJPROP_TIME, 0, time1);
+   ObjectSetDouble(chart_ID, id, OBJPROP_PRICE, 0, price1);
+   ObjectSetInteger(chart_ID, id, OBJPROP_TIME, 1, time2);
+   ObjectSetDouble(chart_ID, id, OBJPROP_PRICE, 1, price2);
