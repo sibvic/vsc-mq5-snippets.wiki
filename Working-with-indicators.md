@@ -154,3 +154,11 @@ Create WPR indicator
 Translate into
 
     handle = iWPR(_Symbol, _Period, calc_period);
+
+## adMT5
+
+Create AD indicator
+
+Translates into
+
+    handle = iAD(_Symbol, _Period, |VOLUME_TICK,VOLUME_REAL|);
