@@ -33,7 +33,6 @@ Translates into
        return target;
     }
 
-    int zz;
     int OnInit(void)
     {
        IndicatorObjPrefix = GenerateIndicatorPrefix("123Patterns");
@@ -60,9 +59,14 @@ Translates into
                     const int& spread[]          // Spread array
     )
     {
-       for (int pos = prev_calculated; pos < rates_total; ++pos)
+       if (prev_calculated <= 0 || prev_calculated > rates_total)
        {
-      
+          ArrayInitialize(out, EMPTY_VALUE);
+       }
+       int first = 0;
+       for (int pos = MathMax(first, prev_calculated - 1); pos < rates_total; ++pos)
+       {
+          int oldPos = rates_total - pos - 1;
        }
        return rates_total;
     }
