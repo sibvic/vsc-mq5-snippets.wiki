@@ -162,3 +162,11 @@ Create AD indicator
 Translates into
 
     handle = iAD(_Symbol, _Period, |VOLUME_TICK,VOLUME_REAL|);
+
+## bandsMT5
+
+Create Bands indicator
+
+Translates into
+
+    handle = iBands(_Symbol, _Period, bb_period, bb_shift, bb_deviation, |PRICE_CLOSE,PRICE_OPEN,PRICE_HIGH,PRICE_LOW,PRICE_MEDIAN,PRICE_TYPICAL,PRICE_WEIGHTED|);
