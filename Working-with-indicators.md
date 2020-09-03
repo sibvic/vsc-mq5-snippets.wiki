@@ -122,21 +122,33 @@ Moving average on array.
 
 Translates into
 
-    int weightsum;
-    switch (average_type)
+    #include <MovingAverages.mqh>
+    void MAOnArray(const int rates_total, const int prev_calculated, int sourceFirst, ENUM_MA_METHOD method, int period, double& in[], double& out[])
     {
-       case MODE_SMA:
-          SimpleMAOnBuffer(rates_total, prev_calculated, $begin, pos, in, out);
-          break;
-       case MODE_EMA:
-          ExponentialMAOnBuffer(rates_total, prev_calculated, begin, pos, in, out);
-          break;
-       case MODE_SMMA:
-          SmoothedMAOnBuffer(rates_total, prev_calculated, begin, pos, in, out);
-          break;
-       case MODE_LWMA:
-          LinearWeightedMAOnBuffer(rates_total, prev_calculated, begin, pos, in, out, weightsum);
-          break;
+       if (period == 1)
+       {
+          for (int pos = sourceFirst; pos < rates_total; ++pos)
+          {
+             out[pos] = in[pos];
+          }
+          return;
+       }
+       int weightsum;
+       switch (method)
+       {
+          case MODE_SMA:
+             SimpleMAOnBuffer(rates_total, prev_calculated, sourceFirst, period, in, out);
+             break;
+          case MODE_EMA:
+             ExponentialMAOnBuffer(rates_total, prev_calculated, sourceFirst, period, in, out);
+             break;
+          case MODE_SMMA:
+             SmoothedMAOnBuffer(rates_total, prev_calculated, sourceFirst, period, in, out);
+             break;
+          case MODE_LWMA:
+             LinearWeightedMAOnBuffer(rates_total, prev_calculated, sourceFirst, period, in, out, weightsum);
+             break;
+       }
     }
 
 ## sarMT5
