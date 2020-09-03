@@ -133,3 +133,25 @@ Translates into
         case PRICE_WEIGHTED:
             break;
     }
+
+## stdevMT5
+
+StDev function
+
+Translates into
+
+    double StDev(double& data[], int period, int pos)
+    {
+       return MathSqrt(Variance(data, period, pos));
+    }
+    double Variance(double& data[], int period, int pos)
+    {
+       double sum = 0;
+       double ssum = 0;
+       for (int i = 0; i < period; i++)
+       {
+          sum += data[pos - i];
+          ssum += MathPow(data[pos - i], 2);
+       }
+       return (ssum * period - sum * sum) / (period * (period - 1));
+    }
