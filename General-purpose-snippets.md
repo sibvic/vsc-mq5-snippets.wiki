@@ -155,3 +155,13 @@ Translates into
        }
        return (ssum * period - sum * sum) / (period * (period - 1));
     }
+
+## OnTickMT5
+
+OnTick function
+
+Translates into
+
+    void OnTick()
+    {
+    }
