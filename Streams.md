@@ -35,6 +35,7 @@ Create an arrows stream.
 Translates into
 
     SetIndexBuffer(id, buffer, INDICATOR_DATA);
+    PlotIndexSetInteger(id, PLOT_DRAW_TYPE, DRAW_ARROW);
     PlotIndexSetInteger(id, PLOT_ARROW, code);
     PlotIndexSetInteger(id, PLOT_ARROW_SHIFT, 5);
 
