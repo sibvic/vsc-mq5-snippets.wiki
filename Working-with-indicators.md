@@ -182,3 +182,11 @@ Create Bands indicator
 Translates into
 
     handle = iBands(_Symbol, _Period, bb_period, bb_shift, bb_deviation, |PRICE_CLOSE,PRICE_OPEN,PRICE_HIGH,PRICE_LOW,PRICE_MEDIAN,PRICE_TYPICAL,PRICE_WEIGHTED|);
+
+## demarkerMT5
+
+DeMarket indicator
+
+Translates into
+
+    handle = iDeMarker(_Symbol, _Period, demarker_period);
