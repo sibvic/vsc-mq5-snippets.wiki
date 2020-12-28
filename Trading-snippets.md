@@ -40,7 +40,7 @@ Get history deal string property
 
 Translates into
 
-    HistoryDealGetString(|DEAL_SYMBOL,DEAL_COMMENT,DEAL_EXTERNAL_ID|)
+    HistoryDealGetString(ticketId, |DEAL_SYMBOL,DEAL_COMMENT,DEAL_EXTERNAL_ID|)
 
 ## HistoryDealGetIntegerMT5
 
@@ -48,7 +48,7 @@ Get history deal integer property
 
 Translates into
 
-    HistoryDealGetInteger(|DEAL_TICKET,DEAL_ORDER,DEAL_TIME,DEAL_TIME_MSC,DEAL_TYPE,DEAL_ENTRY,DEAL_MAGIC,DEAL_REASON,DEAL_POSITION_ID|)
+    HistoryDealGetInteger(ticketId, |DEAL_TICKET,DEAL_ORDER,DEAL_TIME,DEAL_TIME_MSC,DEAL_TYPE,DEAL_ENTRY,DEAL_MAGIC,DEAL_REASON,DEAL_POSITION_ID|)
 
 ## HistoryDealGetDoubleMT5
 
@@ -56,4 +56,4 @@ Get history deal double property
 
 Translates into 
 
-    HistoryDealGetDouble(|DEAL_VOLUME,DEAL_PRICE,DEAL_COMMISSION,DEAL_SWAP,DEAL_PROFIT,DEAL_FEE|)
+    HistoryDealGetDouble(ticketId, |DEAL_VOLUME,DEAL_PRICE,DEAL_COMMISSION,DEAL_SWAP,DEAL_PROFIT,DEAL_FEE|)
