@@ -46,6 +46,14 @@ Translates into
 
     AccountInfoInteger(ACCOUNT_LOGIN)
 
+## AccountLeverageMT5
+
+MT4's AccountLeverage() analog.
+
+Translates into
+
+    AccountInfoInteger(ACCOUNT_LEVERAGE)
+
 ## AccountInfoIntegerMT5 
  
 Get account integer value.
