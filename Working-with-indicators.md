@@ -190,3 +190,11 @@ DeMarket indicator
 Translates into
 
     handle = iDeMarker(_Symbol, _Period, demarker_period);
+
+## osmaMT5
+
+OsMA indicator
+
+Translates into
+
+    handle = iOsMA(_Symbol, _Period, fast_ema_period, slow_ema_period, signal_period, |PRICE_CLOSE,PRICE_OPEN,PRICE_HIGH,PRICE_LOW,PRICE_MEDIAN,PRICE_TYPICAL,PRICE_WEIGHTED|);
